@@ -1,10 +1,9 @@
-import {onRequest} from "firebase-functions/https";
-import express from 'express';
+import { onRequest } from "firebase-functions/https";
+import { createApp } from "./app/app.js";
+import { logger } from "./shared/logger/logger.js";
 
-const app = express();
+const app = createApp();
 
-app.get('/health', (_req, res) => {
-  res.status(200).json({ ok: true, service: 'ToDoListSE API' });
-});
+logger.info("ToDoListSE API initialized");
 
 export const api = onRequest(app);
