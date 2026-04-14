@@ -6,4 +6,7 @@ const app = createApp();
 
 logger.info("ToDoListSE API initialized");
 
-export const api = onRequest(app);
+export const api = onRequest(
+  { region: "us-central1", invoker: "public" },
+  app,
+);

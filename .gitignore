@@ -65,5 +65,8 @@ node_modules/
 # dotenv environment variables file
 .env
 
+# Firebase Hosting build output
+public/
+
 # dataconnect generated files
 .dataconnect

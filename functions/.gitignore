@@ -9,5 +9,10 @@ typings/
 node_modules/
 *.local
 
+# Environment files
+.env
+.env.*
+!.env.example
+
 # Test coverage
 coverage/

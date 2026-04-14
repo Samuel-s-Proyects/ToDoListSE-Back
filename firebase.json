@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "public": "../ToDoListSEFront/dist/atom-challenge-fe-template/browser",
+    "public": "public",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "rewrites": [
       {
